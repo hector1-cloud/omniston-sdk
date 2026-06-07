@@ -33,7 +33,7 @@
     "@ston-fi/omniston-sdk": "workspace:*",
     "@tanstack/react-query": "^5.49.2",
     "rxjs": "^7.8.1",
-    "vitest": "1.6.0"
+    "vitest": "4.1.0"
   },
   "devDependencies": {
     "@ston-fi/typescript-config": "workspace:*",
